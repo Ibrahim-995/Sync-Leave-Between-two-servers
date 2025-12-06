@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form_inherit_leave_remote" model="ir.ui.view">
+        <field name="name">res.config.settings.inherit.leave.remote.sync</field>
+        <field name="model">res.config.settings</field>
+        <!-- change this line 👇 -->
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+
+            <xpath expr="//block[last()]" position="after">
+                <block title="Remote Leave Sync (Odoo 14)">
+                    <setting string="Remote Odoo Host">
+                        <field name="remote_host" placeholder="http://example.com"/>
+                    </setting>
+                    <setting string="Remote Database Name">
+                        <field name="remote_db" placeholder="odoo14_db"/>
+                    </setting>
+                    <setting string="Remote Username">
+                        <field name="remote_user" placeholder="admin"/>
+                    </setting>
+                    <setting string="Remote Password">
+                        <field name="remote_password" widget="password"/>
+                    </setting>
+                </block>
+            </xpath>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+
+        <record id="ir_cron_leave_remote_sync_hourly" model="ir.cron">
+            <field name="name">Leave Remote Sync (Hourly)</field>
+            <field name="model_id" ref="hr_holidays.model_hr_leave"/>
+            <field name="state">code</field>
+            <field name="code">model.cron_leave_remote_sync_hourly()</field>
+
+            <field name="interval_number">1</field>
+            <field name="interval_type">hours</field>
+
+            <field name="numbercall">-1</field>
+            <field name="doall">False</field>
+            <field name="active">True</field>
+        </record>
+
+    </data>
+</odoo>
